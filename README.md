@@ -6,7 +6,7 @@ This repository contains test markdown files used to test different link types.
   - [Lorum Ipsum Test](./lorum-ipsum.md)
 
 - Absolute link to the same test file (placeholder):
-  - [Lorum Ipsum Test (absolute placeholder)](https://github.com/OWNER/REPO/blob/BRANCH/lorum-ipsum.md)
+  - [Lorum Ipsum Test (absolute placeholder)](<PATH>/lorum-ipsum.md)
 
 - Relative link to a test file in a sub directory:
   - [Subdir Test](./subdir/sub-test.md)
